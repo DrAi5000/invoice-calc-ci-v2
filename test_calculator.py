@@ -24,6 +24,9 @@ class TestInvoiceCalculator(unittest.TestCase):
     def test_zero_tax(self):
         self.assertEqual(generate_total(self.items, 0.0), 115.0)
 
+    def test_zero_tax(self)
+        self.assertEqual(generate_total(self.items, 0.0), 115.0)
+
 
 if __name__ == "__main__":
     unittest.main()
