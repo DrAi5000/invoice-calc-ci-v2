@@ -36,5 +36,5 @@ jobs:
     needs: test
     steps:
       - name: Confirm build health
-      run: echo "All 4 OS/Python matrix jobs passsed successfully"
+        run: echo "All 4 OS/Python matrix jobs passsed successfully"
     
