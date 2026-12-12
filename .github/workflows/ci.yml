@@ -9,7 +9,7 @@ on:
 
 jobs:
   test:
-    name: Test (${{ matrix.os }}, )Python ${{ matrix.pyhton-version }}
+    name: Test (${{ matrix.os }}, Python ${{ matrix.pyhton-version }})
     runs-on: ${{ matrix.os}}
     strategy:
       fail-fast: false
@@ -18,7 +18,7 @@ jobs:
         python-version: ["3.11", "3.12"]
     steps:
       - name: Checkout repository
-        uses: actions/checkout@4
+        uses: actions/checkout@v4
 
       - name: Set up Python ${{ matrix.python-version }}
         uses: actions/setup-python@v5
